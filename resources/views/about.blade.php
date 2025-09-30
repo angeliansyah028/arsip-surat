@@ -39,15 +39,15 @@
     <div class="profile-image-wrapper">
         {{-- Ganti dengan path foto Anda yang sudah benar --}}
         {{-- Jika Anda tidak punya foto, bisa gunakan placeholder icon --}}
-        <img src="{{ asset('storage/diri/aku.jpeg') }}" alt="Foto Profil" style="width: 150px; height: 150px; border-radius: 50%; margin-right: 20px;">
+        <img src="{{ asset('storage/diri/angel.jpeg') }}" alt="Foto Profil" style="width: 150px; height: 150px; border-radius: 50%; margin-right: 20px;">
     </div>
 
     <div class="profile-details">
         <p>Aplikasi ini dibuat oleh:</p>
-        <p><strong>Nama:</strong> Aura Primadita Pratama</p>
+        <p><strong>Nama:</strong> Angeliansyah</p>
         <p><strong>Prodi:</strong> D3-MI PSDKU Kediri</p>
-        <p><strong>NIM:</strong> 2331730115</p>
-        <p><strong>Tanggal:</strong> 31 Maret 2005</p>
+        <p><strong>NIM:</strong> 2331730028</p>
+        <p><strong>Tanggal:</strong> 12 Februari 2005</p>
     </div>
 
 </div>
